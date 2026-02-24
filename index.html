@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Rhel Website</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>Rhel Website</h1>
+        <div class="buttons">
+            <a href="login.html" class="btn">Login</a>
+            <a href="login.html" class="btn">Sign Up</a>
+        </div>
+    </header>
+
+    <!-- SLIDER -->
+    <section class="slider">
+        <img class="slide active" src="6.jpg">
+        <img class="slide" src="download (1).jpg">
+        <img class="slide" src="7.jpg">
+
+        <button class="prev" onclick="changeSlide(-1)">❮</button>
+        <button class="next" onclick="changeSlide(1)">❯</button>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="gallery">
+
+        <div class="card">
+            <img src="12.jpg">
+            <h3>Car 1</h3>
+            <p>This is a short description </p>
+        </div>
+
+        <div class="card">
+            <img src="1.jpg">
+            <h3>Car 2</h3>
+            <p>This is a short description </p>
+        </div>
+
+        <div class="card">
+            <img src="2.jpg">
+            <h3>Car 3</h3>
+            <p>This is a short description </p>
+        </div>
+
+        <div class="card">
+            <img src="download.jpg">
+            <h3>Car 4</h3>
+            <p>This is a short description.</p>
+        </div>
+
+        <div class="card">
+            <img src="3.jpg">
+            <h3>Car 5</h3>
+            <p>This is a short description </p>
+        </div>
+
+        <div class="card">
+            <img src="4.jpg">
+            <h3>Car 6</h3>
+            <p>This is a short description </p>
+        </div>
+
+        <div class="card">
+            <img src="5.jpg">
+            <h3>Car 7</h3>
+            <p>This is a short description </p>
+        </div>
+
+        <div class="card">
+            <img src="6.jpg">
+            <h3>Car 8</h3>
+            <p>This is a short description </p>
+        </div>
+
+        <div class="card">
+            <img src="download (1).jpg">
+            <h3>Car 9</h3>
+            <p>This is a short description </p>
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>About Us</h3>
+                <p>Example</p>
+            </div>
+
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <a href="#">Home</a>
+                <a href="login.html">Login</a>
+                <a href="login.html">Sign Up</a>
+            </div>
+
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>orhella24@gmail.com</p>
+                <p>Phone: +250 791920297</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Rhel Website | All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <script>
+        let slideIndex = 0;
+        const slides = document.querySelectorAll(".slide");
+
+        function showSlide(index) {
+            slides.forEach(slide => slide.classList.remove("active"));
+            slides[index].classList.add("active");
+        }
+
+        function changeSlide(step) {
+            slideIndex += step;
+            if (slideIndex >= slides.length) slideIndex = 0;
+            if (slideIndex < 0) slideIndex = slides.length - 1;
+            showSlide(slideIndex);
+        }
+
+        setInterval(() => {
+            changeSlide(1);
+        }, 4000);
+    </script>
+
+</body>
+</html>
